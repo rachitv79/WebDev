@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SportZone - Sports Equipment Marketplace</title>
+  <style>
+    body { font-family: Arial; text-align: center; background-color: #f2f2f2; }
+    h1 { background-color: navy; color: white; padding: 15px; }
+    .card { display: inline-block; width: 200px; margin: 8px; padding: 10px;
+            background-color: white; border: 1px solid gray; vertical-align: top; }
+    img { object-fit: contain; }
+    .add { display: block; cursor: pointer; background-color: navy; color: white; padding: 6px; }
+    body { counter-reset: total; }
+    #cart li { display: none; }
+    body:has(#c1:checked) #i1 { display: block; counter-increment: total 1200; }
+    body:has(#c2:checked) #i2 { display: block; counter-increment: total 700; }
+    body:has(#c3:checked) #i3 { display: block; counter-increment: total 900; }
+    body:has(#c4:checked) #i4 { display: block; counter-increment: total 850; }
+    body:has(#c5:checked) #i5 { display: block; counter-increment: total 350; }
+    body:has(#c6:checked) #i6 { display: block; counter-increment: total 1500; }
+    body:has(#c7:checked) #i7 { display: block; counter-increment: total 600; }
+    #total::after { content: counter(total); }
+  </style>
+</head>
+<body>
+
+  <h1>SportZone</h1>
+  <p><a href="#products">Products</a> | <a href="#cart">Cart</a> | <a href="#order">Order</a> | <a href="#contact">Contact</a></p>
+
+  <h2>Buy your sports gear here!</h2>
+
+  <h2 id="products">Our Products</h2>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\bat.jpeg" alt="Cricket Bat" width="150" height="150">
+    <h3>Cricket Bat</h3>
+    <p>Wooden bat.</p>
+    <p><b>₹1200</b></p>
+    <label class="add"><input type="checkbox" id="c1" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\football.jpeg" alt="Football" width="150" height="150">
+    <h3>Football</h3>
+    <p>Size 5 football.</p>
+    <p><b>₹700</b></p>
+    <label class="add"><input type="checkbox" id="c2" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\badminton.jpeg" alt="Badminton Racket" width="150" height="150">
+    <h3>Badminton Racket</h3>
+    <p>Light racket.</p>
+    <p><b>₹900</b></p>
+    <label class="add"><input type="checkbox" id="c3" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\basketball.jpeg" alt="Basketball" width="150" height="150">
+    <h3>Basketball</h3>
+    <p>Rubber ball.</p>
+    <p><b>₹850</b></p>
+    <label class="add"><input type="checkbox" id="c4" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\tennis.jpeg" alt="Tennis Balls" width="150" height="150">
+    <h3>Tennis Balls</h3>
+    <p>Pack of 3.</p>
+    <p><b>₹350</b></p>
+    <label class="add"><input type="checkbox" id="c5" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\gloves.jpeg" alt="Boxing Gloves" width="150" height="150">
+    <h3>Boxing Gloves</h3>
+    <p>Padded gloves.</p>
+    <p><b>₹1500</b></p>
+    <label class="add"><input type="checkbox" id="c6" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\LOQ\OneDrive\Desktop\tabletennis.jpeg" alt="Table Tennis Set" width="150" height="150">
+    <h3>Table Tennis Set</h3>
+    <p>2 paddles and balls.</p>
+    <p><b>₹600</b></p>
+    <label class="add"><input type="checkbox" id="c7" form="cartform"> Add to Cart</label>
+  </div>
+
+  <div id="cart">
+    <h2>Your Cart</h2>
+    <ul style="padding: 0; list-style: none;">
+      <li id="i1">Cricket Bat - ₹1200</li>
+      <li id="i2">Football - ₹700</li>
+      <li id="i3">Badminton Racket - ₹900</li>
+      <li id="i4">Basketball - ₹850</li>
+      <li id="i5">Tennis Balls - ₹350</li>
+      <li id="i6">Boxing Gloves - ₹1500</li>
+      <li id="i7">Table Tennis Set - ₹600</li>
+    </ul>
+    <p><b id="total">Total: ₹</b></p>
+    <form id="cartform"><input type="reset" value="Clear Cart"></form>
+  </div>
+
+  <h2 id="order">Order Form</h2>
+  <form>
+    <p>Name: <input type="text"></p>
+    <p>Item:
+      <select>
+        <option>Cricket Bat</option>
+        <option>Football</option>
+        <option>Badminton Racket</option>
+        <option>Basketball</option>
+        <option>Tennis Balls</option>
+        <option>Boxing Gloves</option>
+        <option>Table Tennis Set</option>
+      </select>
+    </p>
+    <p>Quantity: <input type="number" min="1" value="1"></p>
+    <input type="submit" value="Place Order">
+  </form>
+
+  <hr>
+  <p id="contact">Contact: sportzone@example.com</p>
+
+</body>
+</html>
